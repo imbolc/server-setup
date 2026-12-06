@@ -144,12 +144,6 @@ EOF
 echo "Configuring tmux"
 cat >>~/.tmux.conf <<'EOF'
 
-# Remap prefix from 'C-b' to 'C-a'
-unbind C-b
-set-option -g prefix C-a
-bind-key C-a last-window
-bind-key C-c new-window
-
 # Disable mouse mode
 set -g mouse off
 
