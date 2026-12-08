@@ -156,6 +156,16 @@ set -g default-terminal "screen-256color"
 
 # Allows for faster key repetition
 set -s escape-time 0
+
+# Bell settings to allow agents notifications
+set -g visual-bell off
+setw -g monitor-bell on
+
+# Simple panes swith
+bind h select-pane -L
+bind j select-pane -D
+bind k select-pane -U
+bind l select-pane -R
 EOF
 
 echo "Updating user .inputrc"
